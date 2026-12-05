@@ -1281,5 +1281,25 @@
     "month": 11,
     "day": 30,
     "id": 66
+  },
+  {
+    "title": "12月“出海”活动日历请查收 - 北京海外综合服务平台",
+    "organizer": "京企走出去服务平台",
+    "type": "forum",
+    "typeLabel": "论坛",
+    "topics": [
+      "general"
+    ],
+    "status": "completed",
+    "statusLabel": "已举办",
+    "priority": "medium",
+    "desc": "12月“出海”活动日历请查收 - 北京海外综合服务平台 .art-page .art-hd .sub-title { margin-top: 10px; text-align: center; color: #79879c; font-size: 16px; line-height: 1.5; } .art-page .art-bd .con p:empty { display: none; margin: 0; } .art-page .art-bd .con img { display: block; margin: 20px auto; max-width: 80%; height:",
+    "url": "https://beijing.investgo.cn/article/touchd/hdyg/202612/872560.html?channelId=144@cuId=53d8a7e4a232960d01a2355683b60251",
+    "venue": "",
+    "registration": "详见活动链接",
+    "year": 2026,
+    "month": 12,
+    "day": 2,
+    "id": 67
   }
 ]
