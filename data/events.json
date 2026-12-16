@@ -1301,5 +1301,25 @@
     "month": 12,
     "day": 2,
     "id": 67
+  },
+  {
+    "title": "全球数字经济城市联盟年会在北京召开 全球数字经济合作充满新机遇",
+    "organizer": "北京市经信局",
+    "type": "forum",
+    "typeLabel": "论坛",
+    "topics": [
+      "digital"
+    ],
+    "status": "completed",
+    "statusLabel": "已举办",
+    "priority": "medium",
+    "desc": "全球数字经济城市联盟年会在北京召开 全球数字经济合作充满新机遇_工作动态_北京市经济和信息化局 var _yfx_nodeid = \"14125\"; var _yfx_contentid = \"4989903\"; var _yfx_title = \"全球数字经济城市联盟年会在北京召开 全球数字经济合作充满新机遇\"; var _yfx_editor = \"\"; var _yfx_pubtime = \"2026-12-14 10:45:16\"; 首页 > 要闻发布 > 工作动态 全球数字经济城市联盟年会在北京召开 全球数字经济合作充满新机遇 来源： 办公室 发布日期： 2026-12-14 10",
+    "url": "https://jxj.beijing.gov.cn/jxdt/gzdt/202612/t20261214_4989903.html",
+    "venue": "",
+    "registration": "详见活动链接",
+    "year": 2026,
+    "month": 12,
+    "day": 14,
+    "id": 68
   }
 ]
