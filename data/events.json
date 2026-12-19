@@ -1321,5 +1321,25 @@
     "month": 12,
     "day": 14,
     "id": 68
+  },
+  {
+    "title": "北京，到2030年建成全球数字经济标杆城市",
+    "organizer": "北京市经信局",
+    "type": "forum",
+    "typeLabel": "论坛",
+    "topics": [
+      "digital"
+    ],
+    "status": "completed",
+    "statusLabel": "已举办",
+    "priority": "medium",
+    "desc": "北京，到2030年建成全球数字经济标杆城市_工作动态_北京市经济和信息化局 var _yfx_nodeid = \"14125\"; var _yfx_contentid = \"4995757\"; var _yfx_title = \"北京，到2030年建成全球数字经济标杆城市\"; var _yfx_editor = \"\"; var _yfx_pubtime = \"2026-12-16 11:30:15\"; 首页 > 要闻发布 > 工作动态 北京，到2030年建成全球数字经济标杆城市 来源： 办公室 发布日期： 2026-12-16 11:30 【字体：大中小】 打印 12月15日，北京市人民政府",
+    "url": "https://jxj.beijing.gov.cn/jxdt/gzdt/202612/t20261216_4995757.html",
+    "venue": "",
+    "registration": "详见活动链接",
+    "year": 2026,
+    "month": 12,
+    "day": 16,
+    "id": 69
   }
 ]
