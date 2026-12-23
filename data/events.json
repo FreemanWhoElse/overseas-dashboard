@@ -1341,5 +1341,25 @@
     "month": 12,
     "day": 16,
     "id": 69
+  },
+  {
+    "title": "北京绿色企业“走出去”，这场交流会聚焦关键问题 - 北京海外综合服务平台",
+    "organizer": "京企走出去服务平台",
+    "type": "forum",
+    "typeLabel": "论坛",
+    "topics": [
+      "general"
+    ],
+    "status": "completed",
+    "statusLabel": "已举办",
+    "priority": "medium",
+    "desc": "北京绿色企业“走出去”，这场交流会聚焦关键问题 - 北京海外综合服务平台 .art-page .art-hd .sub-title { margin-top: 10px; text-align: center; color: #79879c; font-size: 16px; line-height: 1.5; } .art-page .art-bd .con p:empty { display: none; margin: 0; } .art-page .art-bd .con img { display: block; margin: 20px auto; max-width: 80%;",
+    "url": "https://beijing.investgo.cn/article/touchd/hdbd/202612/875235.html?channelId=145@cuId=53d8a7e4a299954301a29cb435690178",
+    "venue": "",
+    "registration": "详见活动链接",
+    "year": 2026,
+    "month": 11,
+    "day": 27,
+    "id": 70
   }
 ]
